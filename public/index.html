@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Домашние задания</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Домашние задания</h1>
+        <form id="form">
+            <label>Предмет
+                <input id="subject" required maxlength="60" placeholder="Математика">
+            </label>
+            <label>Задание
+                <input id="task" required maxlength="300" placeholder="Решить задачи 5 и 6">
+            </label>
+            <label>Сдать до
+                <input id="deadline" type="date" min="0001-01-01" max="9999-12-31" required>
+            </label>
+            <button id="submit" type="submit">Добавить</button>
+            <button id="cancel" type="button" hidden>Отмена</button>
+        </form>
+        <p id="error" role="alert"></p>
+        <h2>Список заданий</h2>
+        <p id="empty">Загрузка…</p>
+        <ul id="list"></ul>
+        <template id="row">
+            <li>
+                <label class="details">
+                    <input type="checkbox">
+                    <span>
+                        <strong></strong>
+                        <span class="description"></span>
+                    </span>
+                </label>
+                <time></time>
+                <div>
+                    <button class="edit">Изменить</button>
+                    <button class="delete">Удалить</button>
+                </div>
+            </li>
+        </template>
+    </main>
+</body>
+</html>
+
